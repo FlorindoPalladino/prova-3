@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply box-border;
+  }
+
+  body {
+    @apply bg-black text-gray-100 font-sans antialiased overflow-x-hidden;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 0 10px rgba(0, 240, 255, 0.8),
+                 0 0 20px rgba(0, 240, 255, 0.6),
+                 0 0 30px rgba(0, 240, 255, 0.4);
+  }
+
+  .text-glow-magenta {
+    text-shadow: 0 0 10px rgba(255, 0, 255, 0.8),
+                 0 0 20px rgba(255, 0, 255, 0.6),
+                 0 0 30px rgba(255, 0, 255, 0.4);
+  }
+
+  .box-glow-cyan {
+    box-shadow: 0 0 15px rgba(0, 240, 255, 0.5),
+                0 0 30px rgba(0, 240, 255, 0.3),
+                0 0 45px rgba(0, 240, 255, 0.1);
+  }
+
+  .box-glow-magenta {
+    box-shadow: 0 0 15px rgba(255, 0, 255, 0.5),
+                0 0 30px rgba(255, 0, 255, 0.3),
+                0 0 45px rgba(255, 0, 255, 0.1);
+  }
+
+  .gradient-text {
+    background: linear-gradient(135deg, #00f0ff 0%, #ff00ff 50%, #8b00ff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
